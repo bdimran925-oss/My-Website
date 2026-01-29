@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS ARENA - ডাউনলোড পেজ</title>
+<style>
+    /* Basic Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', Arial, sans-serif;
+        background: linear-gradient(135deg, #0f172a, #1e3a8a);
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    /* Top Brand Name */
+    .brand {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: #facc15;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    }
+
+    /* Container */
+    .container {
+        background: rgba(255,255,255,0.05);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 40px 30px;
+        text-align: center;
+        max-width: 400px;
+        width: 100%;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+        color: #fef3c7;
+        margin-bottom: 15px;
+        font-size: 24px;
+    }
+
+    p {
+        color: #e5e7eb;
+        margin-bottom: 30px;
+        font-size: 16px;
+    }
+
+    .download-btn {
+        display: inline-block;
+        background: linear-gradient(45deg, #facc15, #f59e0b);
+        color: #1f2937;
+        font-weight: 600;
+        padding: 18px 50px;
+        font-size: 18px;
+        border: none;
+        border-radius: 15px;
+        text-decoration: none;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .download-btn:hover {
+        background: linear-gradient(45deg, #f59e0b, #fbbf24);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+    }
+
+    .apk-name {
+        display: block;
+        margin-top: 15px;
+        color: #d1d5db;
+        font-size: 14px;
+        word-break: break-all;
+    }
+
+    footer {
+        margin-top: 30px;
+        color: #9ca3af;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* Responsive */
+    @media(max-width: 480px){
+        .container {
+            padding: 30px 20px;
+        }
+
+        .download-btn {
+            padding: 15px 40px;
+            font-size: 16px;
+        }
+
+        h1 {
+            font-size: 20px;
+        }
+
+        .brand {
+            font-size: 24px;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Top Brand Name -->
+    <div class="brand">NEXUS ARENA</div>
+
+    <!-- Container -->
+    <div class="container">
+        <h1>আমার অ্যাপ ডাউনলোড করুন</h1>
+        <p>নিচের বাটনে ক্লিক করে APK ফাইলটি GitHub Releases থেকে ডাউনলোড করুন।</p>
+
+        <!-- Download Button (GitHub Release Link) -->
+        <a href="https://github.com/bdimran925-oss/MyWebsite-/releases/download/untagged-e247f8f052316e593b14/Nexus.Arena.apk" 
+           class="download-btn" target="_blank">ডাউনলোড করুন</a>
+
+        <span class="apk-name">ফাইল: Nexus.Arena.apk</span>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Nexus Arena. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
